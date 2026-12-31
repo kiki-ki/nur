@@ -9,22 +9,22 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    x86_64-linux = "sha256-nVGNsAkp9DpPaFzf50WbCcX9n1vBwHBhj5HKIFrA6KQ=";
-    aarch64-linux = "sha256-oUf95JYmbXE6jzdgTKFfwF9DMcxlaCDrmSJ0NSMGYfA=";
-    x86_64-darwin = "sha256-J7Y1A9nZi8aMZsvz2CSdfYTt/L1RgV3CB657T08fmtI=";
-    aarch64-darwin = "sha256-DyU+Uvot1eaKzar8DS8bYCeGPnQ/yv3/RaxRi/cfV2Q=";
+    x86_64-linux = "1wr2m611iil9pbgpdj5mvyq66116ml3hkagrvwg73jwxvkf1vlfw";
+    aarch64-linux = "1xrpbhg1gj0d8p9pl1whm91a6c8m6xfc6h64j5nvicbch7235gib";
+    x86_64-darwin = "18sva5zj6ps1yyrwnbr50s238smv581sdh6pm5395p9w0xz4pwrx";
+    aarch64-darwin = "1crm28js6ga7yc55bdzmxxagqgcpnfb2wj6nrkn6xxb225pwbb2c";
   };
 
   urlMap = {
-    x86_64-linux = "https://github.com/kiki-ki/go-qo/releases/download/v1.0.0/qo_1.0.0_linux_amd64.tar.gz";
-    aarch64-linux = "https://github.com/kiki-ki/go-qo/releases/download/v1.0.0/qo_1.0.0_linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/kiki-ki/go-qo/releases/download/v1.0.0/qo_1.0.0_darwin_amd64.tar.gz";
-    aarch64-darwin = "https://github.com/kiki-ki/go-qo/releases/download/v1.0.0/qo_1.0.0_darwin_arm64.tar.gz";
+    x86_64-linux = "https://github.com/kiki-ki/go-qo/releases/download/v1.0.1/qo_1.0.1_linux_amd64.tar.gz";
+    aarch64-linux = "https://github.com/kiki-ki/go-qo/releases/download/v1.0.1/qo_1.0.1_linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/kiki-ki/go-qo/releases/download/v1.0.1/qo_1.0.1_darwin_amd64.tar.gz";
+    aarch64-darwin = "https://github.com/kiki-ki/go-qo/releases/download/v1.0.1/qo_1.0.1_darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "qo";
-  version = "1.0.0";
+  version = "1.0.1";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
