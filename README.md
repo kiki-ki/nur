@@ -15,4 +15,4 @@ nix run github:kiki-ki/nur#katanuki
 nix profile install github:kiki-ki/nur#katanuki
 ```
 
-Each release of a tool updates its package.
+They run on Linux and on Macs with Apple silicon. Each release of a tool updates its package.
