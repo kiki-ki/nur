@@ -26,3 +26,4 @@ jobs:
           for package in pkgs/*; do
             nix run ".#$(basename "$package")" -- --version
           done
+      - run: cat flake.lock
