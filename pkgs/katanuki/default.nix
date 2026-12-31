@@ -9,22 +9,22 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    x86_64-linux = "1xyd6gbg8jf7n9spvbcc11z5xcyfqwdw60kw8wmpr48niad76zzc";
-    aarch64-linux = "0fvxd38w8n37885ri917crd4v0yqwaz192bzarpw9lba1ljq3376";
-    x86_64-darwin = "1vazf36vxmvf82hpzpg1p57qai5wi19krrz46lwbdcyf07mvd18d";
-    aarch64-darwin = "1awp4mlpjx2kcbjzgjal33dd0qsdwpihq135mnsf73qddyr4f96w";
+    x86_64-linux = "1anlkqxyl3p11hsrfcn19ij0lbnpdjrhyhgdazi7l9x1cb3zbjyg";
+    aarch64-linux = "1a09y602fa5iwqsv8y5bnrnqc5yz945h2z6sbh9plqghkinps5x0";
+    x86_64-darwin = "0qa17j6hdnnwalcc3y8v11l5lyd9pbw0w4fby8hqch2ngp1wjmfh";
+    aarch64-darwin = "1rh09hrgzwi6azdz9iy51rcjalwvmg83w1bnlvn8bk5afiyxs3kr";
   };
 
   urlMap = {
-    x86_64-linux = "https://github.com/kiki-ki/katanuki/releases/download/v0.10.0/katanuki_0.10.0_linux_amd64.tar.xz";
-    aarch64-linux = "https://github.com/kiki-ki/katanuki/releases/download/v0.10.0/katanuki_0.10.0_linux_arm64.tar.xz";
-    x86_64-darwin = "https://github.com/kiki-ki/katanuki/releases/download/v0.10.0/katanuki_0.10.0_darwin_amd64.tar.xz";
-    aarch64-darwin = "https://github.com/kiki-ki/katanuki/releases/download/v0.10.0/katanuki_0.10.0_darwin_arm64.tar.xz";
+    x86_64-linux = "https://github.com/kiki-ki/katanuki/releases/download/v0.11.0/katanuki_0.11.0_linux_amd64.tar.xz";
+    aarch64-linux = "https://github.com/kiki-ki/katanuki/releases/download/v0.11.0/katanuki_0.11.0_linux_arm64.tar.xz";
+    x86_64-darwin = "https://github.com/kiki-ki/katanuki/releases/download/v0.11.0/katanuki_0.11.0_darwin_amd64.tar.xz";
+    aarch64-darwin = "https://github.com/kiki-ki/katanuki/releases/download/v0.11.0/katanuki_0.11.0_darwin_arm64.tar.xz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "katanuki";
-  version = "0.10.0";
+  version = "0.11.0";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
